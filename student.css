@@ -1,0 +1,145 @@
+:root {
+    --navy-blue: #0a192f;
+    --mint-green: #52b788;
+    --mint-light: #d8f3dc;
+    --page-bg: #e8f5e9; /* Light green page background */
+}
+
+body {
+    font-family: 'Times New Roman', Times, serif;
+    background-color:  #ffffff;
+    color: #333333;
+    margin: 0;
+    padding: 30px;
+}
+
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 25px;
+    border: 2px solid var(--navy-blue);
+    border-radius: 8px;
+}
+
+h1 {
+    text-align: center;
+    color: var(--navy-blue);
+    border-bottom: 2px dashed var(--navy-blue);
+    padding-bottom: 10px;
+}
+
+h2 {
+    color: var(--navy-blue);
+    font-size: 20px;
+}
+
+/* Homework Form Layout */
+.form-section {
+    background-color: var(--mint-light);
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    border: 1px solid var(--mint-green);
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 5px;
+    color: var(--navy-blue);
+}
+
+input {
+    font-family: 'Times New Roman', Times, serif;
+    width: 95%;
+    padding: 8px;
+    font-size: 16px;
+    border: 1px solid var(--navy-blue);
+    border-radius: 4px;
+}
+
+button {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    padding: 8px 16px;
+    border-radius: 4px;
+}
+
+#add-btn {
+    background-color: var(--navy-blue);
+    color: #ffffff;
+    border: none;
+    width: 100%;
+}
+
+#add-btn:hover {
+    background-color: #112240;
+}
+
+/* Average Display Box */
+.stats-section {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.stats-card {
+    background-color: var(--navy-blue);
+    color: #ffffff;
+    padding: 15px;
+    display: inline-block;
+    border-radius: 4px;
+    min-width: 150px;
+}
+
+.stats-card h3 {
+    margin: 0;
+    font-size: 16px;
+    color: var(--mint-green);
+}
+
+#average-grade {
+    margin: 5px 0 0 0;
+    font-size: 28px;
+}
+
+/* Simple Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+th, td {
+    border: 1px solid var(--navy-blue);
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: var(--navy-blue);
+    color: #ffffff;
+}
+
+.delete-btn {
+    background-color: #ff4d4d;
+    color: rgb(249, 162, 162);
+    border: none;
+    padding: 4px 8px;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+/* Bonus: Above Average Rows highlighted in Mint */
+.above-average {
+    background-color: #b7e4c7 !important;
+    font-weight: bold;
+}
